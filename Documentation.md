@@ -25,7 +25,7 @@ WAMP is a lightweight messaging protocol that primarily works over websockets.
 ### <a name="features"></a>Supported WAMP Features
 
 **Basic Spec** [read more](https://github.com/tavendo/WAMP/blob/master/spec/basic.md)
-* [Publish and Subscribe]
+* [Publish and Subscribe](publish_subscribe)
 * Remote Procedure Calls
 * Websocket Transport
 * Internal Transport\*
